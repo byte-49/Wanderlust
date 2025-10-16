@@ -1,0 +1,172 @@
+/* ========== Base Styles ========== */
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 0pxS;
+  padding: 0;
+  background-color: #fafafa;
+}
+
+main {
+  flex: 1;
+}
+
+/* ========== Navbar ========== */
+.navbar {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.fa-compass {
+  font-size: 2rem;
+  color: #fe424d;
+}
+
+.nav-link {
+  color: #222222 !important;
+}
+
+.nav-link:hover {
+  color: #fe424d !important;
+}
+
+/* ========== Buttons ========== */
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+  color: white;
+}
+
+/* ========== Cards ========== */
+.card {
+  transition: transform 0.3s ease-in-out;
+  border: none;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Show Page Specific */
+.show-card {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* ========== Footer ========== */
+footer {
+  margin-top: auto;
+  background-color: #f2f2f2;
+  text-align: center;
+  padding: 1.25rem;
+  color: #222222;
+  font-size: 1rem;
+}
+
+.f-info {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.f-info-socials {
+  width: 100%;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.f-info-links a,
+.f-info-socials a {
+  color: #222222;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.f-info-links a:hover,
+.f-info-socials a:hover {
+  text-decoration: underline;
+  color: #fe424d;
+}
+
+/* ========== Responsive Utilities ========== */
+.container {
+  max-width: 1140px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.mt-4 {
+  margin-top: 1.5rem !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+/* ========== Home icons ===========*/
+.filters {
+  display: flex;
+  overflow-x: auto; /* Enables horizontal scroll */
+  white-space: nowrap;
+  gap: 2rem; /* spacing between icons */
+  padding: 1rem 0;
+  scroll-behavior: smooth; /* smooth scrolling */
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+  margin-left: 12px;
+  margin-right: 12px;
+  align-items: center;
+}
+
+.filter {
+  flex: 0 0 auto; /* prevents shrinking */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, color 0.3s ease; /* smooth hover animation */
+}
+
+.filter i {
+  font-size: 1.1rem;
+}
+
+.filter:hover {
+  color: #ff4500;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+/* Optional: Hide scrollbar for cleaner look */
+.filters::-webkit-scrollbar {
+  display: none;
+}
+
+.tax-toggle {
+  margin-bottom: 15px;
+  margin-right: 5px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 1rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+}
+
+
+.tax-info {
+  display: none;
+}

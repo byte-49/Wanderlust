@@ -1,0 +1,37 @@
+<% layout("layouts/boilerplate") -%>
+
+<div class="container mt-5 text-center">
+  <h1 class="mb-4">🌍 Welcome to WanderLust</h1>
+  <p class="lead">Discover amazing places to stay around the world.</p>
+  <a href="/listings" class="btn btn-primary mt-3">Explore Listings</a>
+</div>
+
+<% if (success && success.length > 0) { %>
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">
+          <%= success %>
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+<% } %>
+
+<% if (error && error.length > 0) { %>
+  <div class="alert alert-danger alert-dismissible fade show mt-3 col-6 offset-3" role="alert">
+    <%= error %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<% } %>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const toastEl = document.getElementById("successToast");
+    if (toastEl) {
+      const toast = new bootstrap.Toast(toastEl);
+      toast.show();
+    }
+  });
+</script>

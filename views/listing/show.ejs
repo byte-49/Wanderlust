@@ -1,0 +1,89 @@
+<% layout('/layouts/boilerplate') -%>
+<body>
+  <div class="container mt-4">
+    <h3><%= listing.title %></h3>
+    <br>
+
+    <div class="card show-card" style="width: 30rem;">
+ 
+      <img src="<%= listing.image?.url || '/images/default.jpg' %>" 
+     class="card-img-top" 
+     alt="Listing Image"
+     style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+
+
+    </div>
+    
+      <div class="card-body">
+        <br>
+        <h2 class="card-title"></h2>
+        <p class="card-text">
+          <br>
+          <strong>Description:</strong> <%= listing.description %><br><br>
+          <strong>Price:</strong> ₹<%= listing.price.toLocaleString("en-In") %><br><br>
+          <strong>Location:</strong> <%= listing.location %><br><br>
+          <strong>Country:</strong> <%= listing.country %> 
+          
+        </p>
+        <a href="/listings/<%= listing._id %>/edit" class="btn btn-warning">Edit this listing</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <form method="POST" action="/listings/<%= listing._id%>?_method=DELETE" style="display:inline;">
+          <button class="btn btn-danger">Delete</button>
+          <br><br>
+        </form>
+      </div>
+      <hr>
+
+      <div class="col-md-8 offset-md-2 mt-5">
+  <h4 class="mb-3"><i>Leave a Review</i></h4>
+  <form action="/listings/<%= listing._id %>/reviews" method="POST"  class="p-4 border rounded shadow-sm bg-light">
+    
+    <div class="mb-3">
+      <label for="rating" class="form-label fw-bold">Rating:</label>
+      <input type="range" min="1" max="5" id="rating" name="review[rating]" class="form-range">
+      <div class="d-flex justify-content-between mt-1">
+        <small>⭐</small>
+        <small>⭐</small>
+        <small>⭐</small>
+        <small>⭐</small>
+        <small>⭐</small>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="comment" class="form-label fw-bold">Comment:</label>
+      <textarea name="review[comment]" id="comment" cols="30" rows="4" class="form-control" placeholder="Write your review here..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Submit Review</button>
+  </form>
+  <hr>
+
+<p><b>All reviews</b></p>
+
+<div class="row">
+    <% for (let review of listing.reviews) { %>
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Random User</h5>
+          <p class="card-text"><%= review.comment %></p>
+          <p class="card-text"><%= review.rating %> ⭐</p>
+          <form action="/listings/<%= listing._id %>/reviews/<%= review._id %>?_method=DELETE" method="POST">
+
+          <button class="btn btn-sm btn-dark">Delete</button>
+        </form>
+        </div>
+      </div>
+    </div>
+    <% } %>
+</div>
+
+
+</div>
+
+    </div>
+  </div>
+  </div>
+  
+</body>

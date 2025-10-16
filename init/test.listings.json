@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "68cad1688d9cd4eadfcaaed9"
+  },
+  "title": "Cliffside Villa in Santorini",
+  "description": "Watch the sunset over the Aegean Sea from this stunning white-washed villa perched on a cliff in Santorini.",
+  "image": {
+    "filename": "listingimage",
+    "url": "https://images.unsplash.com/photo-1501117716987-c8e002d1fba4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+  },
+  "price": 3200,
+  "location": "Santorini",
+  "country": "Greece"
+},
+{
+  "_id": {
+    "$oid": "68cad1688d9cd4eadfcaaeda"
+  },
+  "title": "Countryside Farmhouse in France",
+  "description": "Relax in the peaceful French countryside in this rustic farmhouse surrounded by vineyards and lavender fields.",
+  "image": {
+    "filename": "listingimage",
+    "url": "https://images.unsplash.com/photo-1544986581-efac024faf62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+  },
+  "price": 1900,
+  "location": "Provence",
+  "country": "France"
+},
+{
+  "_id": {
+    "$oid": "68cad1688d9cd4eadfcaaedb"
+  },
+  "title": "Igloo Lodge in Norway",
+  "description": "Stay in a cozy glass igloo and experience the Northern Lights like never before in this arctic retreat.",
+  "image": {
+    "filename": "listingimage",
+    "url": "https://images.unsplash.com/photo-1610004575423-cd2c46c89452?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+  },
+  "price": 2700,
+  "location": "Tromsø",
+  "country": "Norway"
+}]
